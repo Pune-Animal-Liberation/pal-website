@@ -1,7 +1,7 @@
 ---
 title: "Movie Challenge — FC Gate, FC Road"
 date: 2026-11-28
-status: upcoming
+status: concluded
 time: "10:00 AM – 2:00 PM"
 location: "Outside Fergusson College main gate, FC Road, Pune"
 contactPerson: "Pravin Giri: 9284287236"
