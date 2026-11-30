@@ -1,7 +1,7 @@
 ---
 title: "Movie Challenge — Baner, Pune"
 date: 2026-11-29
-status: upcoming
+status: concluded
 time: "5:30 PM – 9:30 PM"
 location: "Vithoba Balaji Murkute Park, Baner, Pune"
 mapLink: https://maps.app.goo.gl/crXDMDRMiwyXGB8Z8
