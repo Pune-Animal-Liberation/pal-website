@@ -17,6 +17,6 @@ Our last full-day challenges turned into 450+ conversations in a day — that is
 🗓 Sunday, 13 December, 10 AM – 6 PM
 📍 Outside Fergusson College main gate, FC Road, Pune
 
-We need about **15–20 volunteers on the ground** across the day — setting up, talking to people, holding placards. No experience needed, and even an hour or two of your time helps.
+We need about **15–20 volunteers on the ground** across the day — setting up, talking to people, holding placards. No experience needed, and even an hour or two of your time helps. Come whenever you can — everyone gets a short briefing before they start, so if you join mid-day, ask the coordinator for the briefing first instead of diving straight into conversations.
 
 [RSVP on the We The Free event page](https://activism.wtf/events/wtf-movie-challenge-pune-13-december-2026) and add your name in the PAL group so we can plan shifts. 💚
