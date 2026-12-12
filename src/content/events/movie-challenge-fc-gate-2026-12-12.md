@@ -10,4 +10,4 @@ slug: movie-challenge-fc-gate-2026-12-12
 
 🎬 This full-day movie challenge has moved to **Sunday, 13 December** — [see the updated event page](/events/movie-challenge-fc-gate-2026-12-13/).
 
-Saturday 12 December is now a print-and-prep day for standees, visiting cards and other resources; any Saturday outreach is not confirmed yet.
+Saturday 12 December became a shorter outreach day instead: chalktivism on FC Road ("do you know where your milk comes from?") and one-on-one conversations with the Pune Book Festival crowd through the evening.
