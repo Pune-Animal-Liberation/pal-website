@@ -1,7 +1,8 @@
 ---
 title: "Full-Day Movie Challenge — FC Gate, FC Road"
 date: 2026-12-13
-status: upcoming
+status: concluded
+recapSummary: "An eight-hour day outside the Fergusson College gate while the book festival crowd walked past. 22 activists worked in shifts, four tablet setups let six people watch the three-minute film at once, and the team logged roughly 400 one-on-one conversations — the biggest single-day outreach PAL has run. Several first-time activists had standout conversations, and the plan is to repeat the format on Sunday 20 December with more setups."
 time: "10:00 AM – 6:00 PM"
 location: "Outside Fergusson College main gate, FC Road, Pune"
 mapLink: https://maps.app.goo.gl/GzCsidkGk9QB3PCs8

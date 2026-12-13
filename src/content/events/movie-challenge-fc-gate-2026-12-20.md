@@ -8,11 +8,11 @@ contactPerson: "Pravin Giri: 9284287236"
 slug: movie-challenge-fc-gate-2026-12-20
 ---
 
-🎬 A full day of the three-minute movie challenge outside the **Fergusson College main gate on FC Road** — the same spot that gave us hundreds of conversations earlier this month.
+🎬 A full day of the three-minute movie challenge outside the **Fergusson College main gate on FC Road** — the same spot where 22 activists clocked around 400 conversations on 13 December.
 
 We show a short film on how animals are farmed, hand out a free vegan treat, and then talk one-on-one with whoever stops to watch. Sunday is the last day of the book festival at FC, so the footpath will be busy all day.
 
 🗓 Sunday, 20 December — full day
 📍 Outside Fergusson College main gate, FC Road, Pune
 
-We need around **15–20 volunteers across the day** — setting up, holding placards, talking to people. No experience needed, and an hour or two of your time helps. Confirm in the PAL activists group so we can plan shifts. 💚
+This time we're scaling up: **7 to 8 tablet setups** so around 12 people can watch at once, and we're aiming for **30+ activists across the day** (22 came last Sunday). No experience needed — set up, hold placards, talk to people, or shadow a conversation first. Everyone gets a short briefing before they start. Confirm in the PAL activists group so we can plan shifts. 💚
