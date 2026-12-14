@@ -2,9 +2,11 @@
 title: "Full-Day Movie Challenge — FC Gate, FC Road"
 date: 2026-12-20
 status: upcoming
+time: "10:00 AM – 6:00 PM"
 location: "Outside Fergusson College main gate, FC Road, Pune"
 mapLink: https://maps.app.goo.gl/GzCsidkGk9QB3PCs8
 contactPerson: "Pravin Giri: 9284287236"
+registrationUrl: https://activism.wtf/events/wtf-movie-challenge-pune-20-december-2026
 slug: movie-challenge-fc-gate-2026-12-20
 ---
 
@@ -12,7 +14,9 @@ slug: movie-challenge-fc-gate-2026-12-20
 
 We show a short film on how animals are farmed, hand out a free vegan treat, and then talk one-on-one with whoever stops to watch. Sunday is the last day of the book festival at FC, so the footpath will be busy all day.
 
-🗓 Sunday, 20 December — full day
+🗓 Sunday, 20 December, 10 AM – 6 PM
 📍 Outside Fergusson College main gate, FC Road, Pune
 
-This time we're scaling up: **7 to 8 tablet setups** so around 12 people can watch at once, and we're aiming for **30+ activists across the day** (22 came last Sunday). No experience needed — set up, hold placards, talk to people, or shadow a conversation first. Everyone gets a short briefing before they start. Confirm in the PAL activists group so we can plan shifts. 💚
+This time we're scaling up: **7 to 8 tablet setups** so around 12 people can watch at once, and we're aiming for **30+ activists across the day** (22 came last Sunday). No experience needed — set up, hold placards, talk to people, or shadow a conversation first. Everyone gets a short briefing before they start. You don't have to stay the whole day — fixed time slots are fine.
+
+[RSVP on the We The Free event page](https://activism.wtf/events/wtf-movie-challenge-pune-20-december-2026) and add your name in the PAL activists group so we can plan shifts. 💚
