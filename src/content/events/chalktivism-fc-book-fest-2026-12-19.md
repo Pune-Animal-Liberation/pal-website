@@ -5,7 +5,8 @@ time: "6:30 PM – 8:00 PM"
 location: "Outside Fergusson College main gate, FC Road, Pune"
 mapLink: https://maps.app.goo.gl/GzCsidkGk9QB3PCs8
 contactPerson: "Pravin Giri: 9284287236"
-status: upcoming
+status: concluded
+recapSummary: "Evening chalktivism outside the Pune Book Festival — the dairy cycle chalked on the pavement outside the FC main gate in English and Devanagari, with passers-by stopping to read as the book-fest crowd walked out."
 slug: chalktivism-fc-book-fest-2026-12-19
 ---
 
