@@ -2,7 +2,7 @@
 title: "Full-Day Movie Challenge — FC Gate, FC Road"
 date: 2026-12-20
 status: concluded
-recapSummary: "A full day of the three-minute movie challenge outside the Fergusson College gate on the last day of the Pune Book Festival. The organisers thanked everyone who turned up in large numbers — including several first-timers, one of whom travelled from Mumbai to join — and the day's photos and clips went up in the group."
+recapSummary: "A full day of the three-minute movie challenge outside the Fergusson College gate on the last day of the Pune Book Festival. The organisers' rough estimate is that 600–700 people watched the three-minute video over the day, with the team in conversations throughout. The organisers thanked everyone who turned up in large numbers — including several first-timers, one of whom travelled from Mumbai to join — and the day's photos and clips went up in the group."
 time: "10:00 AM – 6:00 PM"
 location: "Outside Fergusson College main gate, FC Road, Pune"
 mapLink: https://maps.app.goo.gl/GzCsidkGk9QB3PCs8
