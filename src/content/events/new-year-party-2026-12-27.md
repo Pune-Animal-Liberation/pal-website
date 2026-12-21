@@ -12,6 +12,7 @@ Pune Animal Liberation's last party of 2026 — one more evening of vegan food, 
 📅 **Sunday, 27 December — 4 PM onwards**
 📍 **Countryside Kitchen, Bhavani Peth, Pune**
 🎁 **New Year Party + Secret Santa**
+💸 **Entry: ₹350 per person** — includes dinner (pizza, biryani & fries). Any surplus goes towards PAL's work.
 
 Registrations open soon — the link will be shared here and in the groups.
 
