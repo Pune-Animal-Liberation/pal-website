@@ -1,7 +1,7 @@
 ---
 title: "Full-Day Movie Challenge — Aga Khan Palace"
 date: 2026-12-26
-status: upcoming
+status: concluded
 time: "10:00 AM – 6:00 PM"
 location: "Aga Khan Palace, Yerawada, Pune"
 mapLink: https://maps.app.goo.gl/ZHt2ES2gJi6ri5KQ9
