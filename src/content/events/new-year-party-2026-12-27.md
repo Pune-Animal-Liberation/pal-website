@@ -2,6 +2,7 @@
 title: New Year Party & Secret Santa 2026 🎄
 date: 2026-12-27
 status: concluded
+recapSummary: "Feedback from the team the morning after: the party was \"just fantastic — a great hit\", with people coming up to say we had put up a great show. Thanks to everyone who came, to Pranali for running the day's work allocation and flow, and to Amruta, Twinkle and Aaryaa for the decor that added so much colour and vibe."
 location: Countryside Kitchen, Bhavani Peth, Pune
 time: 4:00 PM onwards
 registrationUrl: https://docs.google.com/forms/d/e/1FAIpQLSf3ezmytNBgfYbilubXD2K_urPjJZFmri-cLCkriVBFiecQzQ/viewform
