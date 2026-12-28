@@ -1,7 +1,7 @@
 ---
 title: New Year Party & Secret Santa 2026 🎄
 date: 2026-12-27
-status: upcoming
+status: concluded
 location: Countryside Kitchen, Bhavani Peth, Pune
 time: 4:00 PM onwards
 registrationUrl: https://docs.google.com/forms/d/e/1FAIpQLSf3ezmytNBgfYbilubXD2K_urPjJZFmri-cLCkriVBFiecQzQ/viewform
