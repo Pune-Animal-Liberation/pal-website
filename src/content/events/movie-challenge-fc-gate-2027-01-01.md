@@ -1,7 +1,7 @@
 ---
 title: "Movie Challenge — New Year's Day at FC Gate"
 date: 2027-01-01
-status: upcoming
+status: concluded
 time: "4:00 PM – 8:00 PM"
 location: "Outside Fergusson College main gate, FC Road, Pune"
 mapLink: https://maps.app.goo.gl/GzCsidkGk9QB3PCs8
